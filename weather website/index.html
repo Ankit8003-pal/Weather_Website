@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherNow - Professional Weather Forecast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⛅ WeatherNow</h1>
+            <p class="subtitle">Your Professional Weather Companion</p>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Search for a city..." />
+            <button onclick="getWeather()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#667eea" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.35-4.35"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div id="weatherResult">
+            <div class="weather-main">
+                <div class="current-weather">
+                    <div class="weather-icon-section">
+                        <div class="weather-icon">☀️</div>
+                        <div class="temperature">28°C</div>
+                    </div>
+                    <div class="weather-info">
+                        <h2 class="city-name">Delhi, IN</h2>
+                        <p class="weather-description">Clear Sky</p>
+                        <div class="weather-details">
+                            <div class="detail-item">
+                                <div class="detail-label">Feels Like</div>
+                                <div class="detail-value">30°C</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-label">Humidity</div>
+                                <div class="detail-value">65%</div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-label">Wind Speed</div>
+                                <div class="detail-value">3.5 m/s</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="forecast-section">
+                <h3 class="forecast-title">5-Day Forecast</h3>
+                <div class="forecast-cards">
+                    <div class="forecast-card">
+                        <div class="forecast-day">Mon</div>
+                        <div class="forecast-icon">☀️</div>
+                        <div class="forecast-temp">29°C</div>
+                        <div class="forecast-desc">Clear Sky</div>
+                    </div>
+                    <div class="forecast-card">
+                        <div class="forecast-day">Tue</div>
+                        <div class="forecast-icon">⛅</div>
+                        <div class="forecast-temp">27°C</div>
+                        <div class="forecast-desc">Partly Cloudy</div>
+                    </div>
+                    <div class="forecast-card">
+                        <div class="forecast-day">Wed</div>
+                        <div class="forecast-icon">🌧️</div>
+                        <div class="forecast-temp">24°C</div>
+                        <div class="forecast-desc">Light Rain</div>
+                    </div>
+                    <div class="forecast-card">
+                        <div class="forecast-day">Thu</div>
+                        <div class="forecast-icon">⛈️</div>
+                        <div class="forecast-temp">23°C</div>
+                        <div class="forecast-desc">Thunderstorm</div>
+                    </div>
+                    <div class="forecast-card">
+                        <div class="forecast-day">Fri</div>
+                        <div class="forecast-icon">🌦️</div>
+                        <div class="forecast-temp">26°C</div>
+                        <div class="forecast-desc">Cloudy</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="additional-info">
+                <div class="info-card">
+                    <div class="info-icon">🌅</div>
+                    <div class="info-content">
+                        <div class="info-label">Sunrise</div>
+                        <div class="info-value">06:15 AM</div>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🌇</div>
+                    <div class="info-content">
+                        <div class="info-label">Sunset</div>
+                        <div class="info-value">06:45 PM</div>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">👁️</div>
+                    <div class="info-content">
+                        <div class="info-label">Visibility</div>
+                        <div class="info-value">10 km</div>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🧭</div>
+                    <div class="info-content">
+                        <div class="info-label">Pressure</div>
+                        <div class="info-value">1013 hPa</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2024 WeatherNow - Professional Weather Service</p>
+    </footer>
+
+    <script src="App.js"></script>
+</body>
+</html>
